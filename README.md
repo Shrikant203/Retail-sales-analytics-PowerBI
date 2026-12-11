@@ -120,8 +120,3 @@ Power BI Desktop · Power Query · DAX · data modelling (star schema)
 ├── screenshots/      one image per report page + data model
 └── theme/            retail-analytics-theme.json
 ```
-
-## Author
-
-**Shrikant Nagare**: aspiring Data Analyst
-LinkedIn: [add your profile link]
