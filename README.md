@@ -2,7 +2,7 @@
 
 An interactive 6-page Power BI report for a multi-store retailer. It tracks sales, profit, customers, products, delivery and returns, and compares 2026 with 2025.
 
-![Overview page](screenshots/01-overview.png)
+![Overview page](01-overview.png)
 
 ---
 
@@ -40,8 +40,8 @@ A retailer with 100 stores across 5 regions needs one place to answer:
 
 | | |
 |---|---|
-| ![Sales](screenshots/02-sales.png) | ![Customers](screenshots/03-customers.png) |
-| ![Products](screenshots/04-products.png) | ![Operations](screenshots/05-operations.png) |
+| ![Sales](02-sales.png) | ![Customers](03-customers.png) |
+| ![Products](04-products.png) | ![Operations](05-operations.png) |
 
 ## Dataset
 
@@ -59,7 +59,7 @@ Synthetic retail data generated with AI for practice: **14 tables, about 20,000 
 
 Star schema with **Sales** as the fact table. Calendar, Customers, Products, Stores and Employees filter it; Payments, Shipping and Returns link to it by OrderID; Inventory links to Products. Targets are matched to the Calendar on year and month.
 
-![Data model](screenshots/data-model.png)
+![Data model](data-model.png)
 
 ## DAX highlights
 
